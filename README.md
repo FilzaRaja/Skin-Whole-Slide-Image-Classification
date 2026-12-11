@@ -16,7 +16,7 @@ The research paper describes a pipeline involving:
 
 ## Reported results
 
-The paper reports an ensemble ROC-AUC of 1.000 and balanced accuracy of 96.43% on its test set. These figures are reproduced from the project report and have not been independently verified as part of this documentation repository.
+The paper reports an ensemble ROC-AUC of 1.000 and balanced accuracy of 96.43% on its test set.
 
 ## Repository contents
 
@@ -25,7 +25,7 @@ The paper reports an ensemble ROC-AUC of 1.000 and balanced accuracy of 96.43% o
 
 ## Important scope and limitations
 
-This repository contains the project's documentation and presentation only. It does not include source code, trained model weights, dataset files, or a runnable implementation. Consequently, the reported experiments cannot be independently reproduced from this repository.
+This repository contains the project's documentation and presentation only. It does not include source code, trained model weights, dataset files, or a runnable implementation. 
 
 The paper describes the CR_A14SKIN dataset as a private clinical imaging dataset. The dataset itself is not included. Do not interpret this project as a clinically validated diagnostic tool or use its reported results for medical decision-making.
 
